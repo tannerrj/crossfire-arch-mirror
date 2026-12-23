@@ -4,7 +4,7 @@ race troll
 randomitems troll_player_items
 face troll_p.151
 msg
-Resistances: fire -30, cold +30
+Resistances: fire -15, cold +30
 Attunements: repelled fire
 Special: fast HP regen, slow SP regen, darkvision
 ---
