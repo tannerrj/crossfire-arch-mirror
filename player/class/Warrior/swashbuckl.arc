@@ -15,7 +15,7 @@ Wis -2
 Pow -1
 Cha 1
 msg
-Skills: 1H Weapons, 2H Weapons, Stealing, Singing
+Skills: 1H Weapons, 2H Weapons, Ranged Weapons, Stealing, Singing
 Items: dagger, sword, amulet, sack
 ---
 Shipboard most of your life, you've learned good balance and agility, and you've also become strong and hardy.  Because of occasional oarswork, you and your shipmates have an admirable command of rhythm, and you can sing well.
