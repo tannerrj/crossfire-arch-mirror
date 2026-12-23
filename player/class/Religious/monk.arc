@@ -14,7 +14,7 @@ Con 1
 Wis 1
 Int -1
 msg
-Skills: Karate, Missile Weapons, Prayer, Sense Magic, Sense Curse, Meditation
+Skills: Karate, Praying, Sense Magic, Sense Curse, Meditation
 Items: robe, sandals, rucksack
 Special: cannot wield weapons
 ---
